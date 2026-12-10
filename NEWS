@@ -1,5 +1,13 @@
 # Releases
 
+## bitergia-analytics-plugin 0.41.0 - (2026-12-10)
+
+**New features:**
+
+ * Upgrade to OpenSearch Dashboards 3.10.0\
+   Upgrade plugin compatibility with OpenSearch Dashboards 3.10.0
+
+
 ## bitergia-analytics-plugin 0.40.0 - (2026-06-22)
 
 **New features:**
